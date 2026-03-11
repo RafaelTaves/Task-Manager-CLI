@@ -1,0 +1,4 @@
+Melhorar função check_db_exists(), para caso estiver vazio adicionar estrutura basica
+Adicionar try catch em read_db()
+Finalizar create_task()
+Refatorar para repository pattern
